@@ -1,0 +1,16 @@
+.list {
+  padding: 5px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items:center;
+  flex-wrap: wrap;
+}
+.image {
+  height: 20px;
+  width: 20px;
+}
+.url {
+  height: 20px;
+  width: 20px;
+}
